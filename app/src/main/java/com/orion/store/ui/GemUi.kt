@@ -265,7 +265,7 @@ fun GhostDetailBanner(vm: MainViewModel, app: AppItem, modifier: Modifier = Modi
                 }
                 else -> {
                     Text(stringResource(R.string.gem_detail_offer, Gems.TRIAL_DAYS), style = MaterialTheme.typography.bodyMedium)
-                    Button({ vm.startGhost(app) }, Modifier.padding(top = 12.dp), shapes = ButtonDefaults.shapes()) {
+                    Button({ vm.startGhost(app) }, modifier = Modifier.padding(top = 12.dp), shapes = ButtonDefaults.shapes()) {
                         Text("👻"); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.ghost_try_week, Gems.TRIAL_DAYS))
                     }
                 }
